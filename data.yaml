@@ -1,0 +1,13 @@
+train: train/images  # 681 görüntü
+val: valid/images    # 65 görüntü  
+test: test/images    # 33 görüntü
+
+nc: 1
+names: ['toyota']
+
+roboflow:
+  workspace: toyotaproject
+  project: toyota-model-mj68u
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/toyotaproject/toyota-model-mj68u/dataset/3
